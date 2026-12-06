@@ -12,6 +12,13 @@ return {
     end,
   },
 
+  {
+    "nvim-tree/nvim-tree.lua",
+    opts = {
+      filters = { dotfiles = true }, -- hide dotfiles by default, toggle with H
+    },
+  },
+
   -- test new blink
   -- { import = "nvchad.blink.lazyspec" },
 
